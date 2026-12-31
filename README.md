@@ -4,7 +4,9 @@ Mini station météo réalisée avec un ESP32 : elle mesure la température et l
  
 Projet personnel réalisé en autodidacte pour apprendre la programmation embarquée.
  
-![Photo du montage](photo-montage.jpg)
+![Photo 1](Photo_station1.jpg)
+![Photo 2](Photo_station2.jpg)
+![Page Web](pageWeb.jpg)
  
 ## Fonctionnalités
  
