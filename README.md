@@ -6,7 +6,7 @@ Projet personnel réalisé en autodidacte pour apprendre la programmation embarq
  
 ![Photo 1](Photo_station1.jpeg)
 ![Photo 2](Photo_station2.jpeg)
-![Page Web](pageWeb.jpeg)
+![Page Web](pageWeb.png)
  
 ## Fonctionnalités
  
